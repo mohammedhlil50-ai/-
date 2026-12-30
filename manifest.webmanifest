@@ -1,0 +1,18 @@
+{
+  "name": "طريق الصحراء",
+  "short_name": "طريق الصحراء",
+  "description": "شق بسرعة، تفادَ السيارات، واجمع العملات.",
+  "start_url": "/-/",
+  "scope": "/-/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "icon-180 (1).png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
